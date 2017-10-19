@@ -1,0 +1,1 @@
+pdf-extract --trace extract --headers --footers --references --no-lines --regions --set 2.4.1/rapport.pdf>A.xml
